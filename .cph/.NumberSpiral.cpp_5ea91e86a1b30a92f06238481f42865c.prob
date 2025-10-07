@@ -1,0 +1,1 @@
+{"name":"Local: NumberSpiral","url":"c:\\Users\\rohit\\OneDrive\\Desktop\\Cses_problemset\\NumberSpiral.cpp","tests":[{"id":1758780937834,"input":"3\n2 3\n1 1\n4 2","output":"8\n1\n15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\rohit\\OneDrive\\Desktop\\Cses_problemset\\NumberSpiral.cpp","group":"local","local":true}
